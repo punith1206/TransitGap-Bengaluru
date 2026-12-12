@@ -1,0 +1,62 @@
+file,layer,city_bbox_overlap_pct,interpretation
+cache/GIS PROJECT/02_Cleaned_Data/Kundalahalli_Pedestrian_Network.gpkg,Kundalahalli_Pedestrian_Network,1.516,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/BMTC_Stops_East_Central.gpkg,BMTC_Stops_East_Central,39.109,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/East_Central_PopStats.gpkg,East_Central_PopStats,43.835,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/BMTC_Stops_Bengaluru.gpkg,BMTC_Stops_Bengaluru,37.402,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/South_Wards.gpkg,South_Wards,23.887,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/West_Wards_Repaired.gpkg,West_Wards_Repaired,24.483,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/QGIS_Temporary_Layers_Backup.gpkg,Kundalahalli_Line_Intersections_Backup,1.397,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Kundalahalli_Pedestrian_Graph.gpkg,Ped_Graph_Edges,1.516,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Kundalahalli_Pedestrian_Graph.gpkg,Ped_Graph_Nodes,1.516,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/East_Wards.gpkg,East_Wards,27.742,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/BusStop_400m_Coverage_EC.gpkg,BusStop_400m_Coverage_EC,40.89,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/BMTC_Stops_Bengaluru_v2.gpkg,BMTC_Stops_Bengaluru_v2,92.327,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/BMTC_Stops.gpkg,bmtc_stops,100.0,extent only
+cache/GIS PROJECT/02_Cleaned_Data/wards_fixed.gpkg,wards_fixed,100.0,extent only
+cache/GIS PROJECT/02_Cleaned_Data/BMTC_Routes_East_Central.gpkg,BMTC_Routes_East_Central,40.925,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Bengaluru_Pedestrian_Network_32643.gpkg,Bengaluru_Pedestrian_Network_32643,100.0,extent only
+cache/GIS PROJECT/02_Cleaned_Data/Population_East_100m_v2.tif,band 1,27.968,regional clip
+cache/GIS PROJECT/02_Cleaned_Data/East_Central_OSM_Highways.gpkg,East_Central_OSM_Highways_lines,83.901,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/BusStop_Coverage_PopStats.gpkg,BusStop_Coverage_PopStats,40.89,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/West_Wards.gpkg,West_Wards,24.483,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Central_Wards_PopStats.gpkg,Central_Wards_PopStats,13.101,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Wards_BusStop_Coverage.gpkg,Wards_BusStop_Coverage,40.89,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/North_Wards_Repaired.gpkg,North_Wards_Repaired,26.633,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/East_Central_Wards.gpkg,East_Central_Wards,43.835,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/East_Central_Pedestrian_Network_Candidate.gpkg,East_Central_Pedestrian_Network_Candidate,42.109,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Kundalahalli_Corrected_Graph.gpkg,Kundalahalli_Graph_Nodes_Corrected,1.748,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Kundalahalli_Corrected_Graph.gpkg,Kundalahalli_Graph_Edges_Corrected,1.748,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/East_Wards_PopStats.gpkg,East_Wards_PopStats,27.742,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Central_Wards.gpkg,Central_Wards,13.101,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/BMTC_Routes_Bengaluru.gpkg,BMTC_Routes_Bengaluru,96.372,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Central_Wards_fixed.gpkg,Central_Wards_fixed,13.101,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Wards_BusStop_Coverage_PopStats.gpkg,Wards_BusStop_Coverage_PopStats,40.89,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Population_Central_100m.tif,band 1,13.391,regional clip
+cache/GIS PROJECT/02_Cleaned_Data/BMTC_Routes.gpkg,bmtc_routes,100.0,extent only
+cache/GIS PROJECT/02_Cleaned_Data/East_Central_Pedestrian_Network_Split_v2.gpkg,East_Central_Pedestrian_Network_Split_v2,42.109,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/wards_projected.gpkg,gba_wards,100.0,extent only
+cache/GIS PROJECT/02_Cleaned_Data/BusStop_400m_Coverage.gpkg,BusStop_400m_Coverage,42.063,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Population_East_Central_100m.tif,band 1,44.185,regional clip
+cache/GIS PROJECT/02_Cleaned_Data/North_Wards.gpkg,North_Wards,26.633,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/East_Central_Network_Test_Area.gpkg,East_Central_Network_Test_Area,54.994,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/East_Central_Pedestrian_Network_Split.gpkg,East_Central_Pedestrian_Network_Split,0.0,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/South_Wards_Repaired.gpkg,South_Wards_Repaired,23.887,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Bengaluru_Pedestrian_Network_Candidate.gpkg,Bengaluru_Pedestrian_Network_Candidate,100.0,extent only
+cache/GIS PROJECT/02_Cleaned_Data/East_Wards_fixed.gpkg,East_Wards_fixed,27.742,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Kundalahalli_Network_Pilot.gpkg,Kundalahalli_Network_Pilot,1.748,partial bbox
+cache/GIS PROJECT/03_Master_QGIS/Ward_Bus_Accessibility_Consistent.gpkg,Ward_Bus_Accessibility,43.835,partial bbox
+cache/GIS PROJECT/03_Master_QGIS/Ward_MultiDistance_Accessibility.gpkg,Ward_MultiDistance_Accessibility,43.835,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/Bengaluru_Ward_Priority_Ranking.gpkg,Bengaluru_Ward_Priority,100.0,extent only
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/Bengaluru_Ward_Accessibility_All_Regions.gpkg,Bengaluru_Ward_Accessibility,100.0,extent only
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/North/Population_North_100m.tif,band 1,26.829,regional clip
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/North/Ward_Bus_Accessibility_Consistent.gpkg,Ward_Bus_Accessibility,26.633,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/North/Population_North_100m_Warped.tif,band 1,27.273,regional clip
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/North/Ward_MultiDistance_Accessibility.gpkg,Ward_MultiDistance_Accessibility,26.633,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/West/Ward_Bus_Accessibility_Consistent.gpkg,Ward_Bus_Accessibility,24.483,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/West/Population_West_100m_Warped.tif,band 1,25.123,regional clip
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/West/Population_West_100m.tif,band 1,24.708,regional clip
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/West/Ward_MultiDistance_Accessibility.gpkg,Ward_MultiDistance_Accessibility,24.483,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/South/Ward_Bus_Accessibility_Consistent.gpkg,Ward_Bus_Accessibility,23.887,partial bbox
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/South/Population_South_100m_Warped.tif,band 1,24.514,regional clip
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/South/Population_South_100m.tif,band 1,24.11,regional clip
+cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/South/Ward_MultiDistance_Accessibility.gpkg,Ward_MultiDistance_Accessibility,23.887,partial bbox

@@ -1,0 +1,8 @@
+layer,features,unique_ids,ids_in_new_feed,list_length_mismatches,directions
+BMTC_Stops_East_Central,1345,1345,1338,0,{}
+BMTC_Stops_Bengaluru,454,454,452,0,{}
+BMTC_Stops_Bengaluru_v2,4638,4638,4621,0,{}
+BMTC_Stops,10128,10128,10096,0,{}
+BMTC_Routes_East_Central,6121,3558,3462,0,"{1: 2595, 0: 3526}"
+BMTC_Routes_Bengaluru,7977,4679,4554,0,"{1: 3325, 0: 4652}"
+BMTC_Routes,8428,4958,4827,0,"{1: 3494, 0: 4934}"

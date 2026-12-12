@@ -1,0 +1,12 @@
+# Python package pin used by the project.
+# This file is NOT a complete environment specification.
+# The tested workflow also requires native system packages:
+# qgis, python3-qgis, python3-gdal, python3-numpy, python3-scipy,
+# python3-matplotlib, python3-pil, libjs-leaflet and poppler-utils.
+# Install PyQGIS/GDAL from Debian/QGIS packages; do not install them with pip.
+# Tested system: Debian 13, Python 3.13.5, QGIS 3.40.6, GDAL 3.10.3.
+#
+# On Debian, prefer the matching system package (python3-numpy) for the
+# system Python used by PyQGIS. This pip pin is for a separate compatible
+# virtual environment only; do not mix it into Debian's system Python.
+numpy==2.2.4

@@ -1,0 +1,79 @@
+layer,valid,crs,source
+400m Coverage - Map,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/Bengaluru_Ward_Accessibility_All_Regions.gpkg|layername=Bengaluru_Ward_Accessibility
+BMTC_Routes_Bengaluru,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/BMTC_Routes_Bengaluru.gpkg
+BMTC_Routes_East_Central,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/BMTC_Routes_East_Central.gpkg
+BMTC_Stops_Bengaluru,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/BMTC_Stops_Bengaluru.gpkg
+BMTC_Stops_Bengaluru_v2,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/BMTC_Stops_Bengaluru_v2.gpkg
+BMTC_Stops_East_Central,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/BMTC_Stops_East_Central.gpkg
+Bengaluru_Pedestrian_Network_32643,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Bengaluru_Pedestrian_Network_32643.gpkg
+Bengaluru_Pedestrian_Network_Candidate,True,EPSG:4326,./cache/GIS PROJECT/02_Cleaned_Data/Bengaluru_Pedestrian_Network_Candidate.gpkg
+Bengaluru_Ward_Accessibility,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/Bengaluru_Ward_Accessibility_All_Regions.gpkg|layername=Bengaluru_Ward_Accessibility
+Bengaluru_Ward_Priority,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/Bengaluru_Ward_Priority_Ranking.gpkg|layername=Bengaluru_Ward_Priority
+BusStop_400m_Coverage_EC,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/BusStop_400m_Coverage_EC.gpkg
+BusStop_400m_Coverage,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/BusStop_400m_Coverage.gpkg
+BusStop_Coverage_PopStats,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/BusStop_Coverage_PopStats.gpkg
+Central_Wards,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Central_Wards.gpkg
+Central_Wards_PopStats,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Central_Wards_PopStats.gpkg
+Central_Wards_fixed,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Central_Wards_fixed.gpkg
+Component_0_4_Gap,True,EPSG:32643,memory?geometry=LineString&crs=EPSG:32643&uid={f5a45ad3-6500-41e9-ad5c-2d7838dd8571}
+Component_0_4_Nearby_OSM_Features,True,EPSG:32643,"memory?geometry=LineString&crs=EPSG:32643&field=fid:int8(0,0)&field=id:int8(0,0)&field=osm_id:string(0,0)&field=name:string(0,0)&field=highway:string(0,0)&field=waterway:string(0,0)&field=aerialway:string(0,0)&field=barrier:string(0,0)&field=man_made:string(0,0)&field=railway:string(0,0)&field=z_order:integer(0,0)&field=other_tags:string(0,0)&uid={3a10eb3c-4220-4a91-a4fe-1b0ab087da2d}"
+East_Central_Network_Test_Area,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/East_Central_Network_Test_Area.gpkg
+OsmQuery,True,EPSG:4326,./cache/GIS PROJECT/02_Cleaned_Data/East_Central_OSM_Highways.gpkg|layername=East_Central_OSM_Highways_lines
+East_Central_Pedestrian_Network_Candidate,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/East_Central_Pedestrian_Network_Candidate.gpkg
+East_Central_Pedestrian_Network_Split,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/East_Central_Pedestrian_Network_Split_v2.gpkg
+East_Central_PopStats,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/East_Central_PopStats.gpkg
+East_Central_Uncovered_Population,True,EPSG:32643,./cache/GIS PROJECT/03_Master_QGIS/Ward_Bus_Accessibility_Consistent.gpkg|layername=Ward_Bus_Accessibility
+East_Central_Wards,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/East_Central_Wards.gpkg
+East_Wards,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/East_Wards.gpkg
+East_Wards_PopStats,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/East_Wards_PopStats.gpkg
+East_Wards_fixed,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/East_Wards_fixed.gpkg
+Kundalahalli_Graph_Edges,True,EPSG:32643,"memory?geometry=LineString&crs=EPSG:32643&field=edge_id:integer(0,0)&field=source_fid:integer(0,0)&field=from_node:integer(0,0)&field=to_node:integer(0,0)&field=length_m:double(0,0)&uid={778341b6-aab3-4fa5-ad11-3951ef096b24}"
+Kundalahalli_Graph_Edges_Corrected,True,EPSG:32643,"memory?geometry=LineString&crs=EPSG:32643&field=edge_id:integer(0,0)&field=source_fid:integer(0,0)&field=from_node:integer(0,0)&field=to_node:integer(0,0)&field=length_m:double(0,0)&uid={2a82f904-6acd-4a67-ab65-e6ac00dd9288}"
+Kundalahalli_Graph_Nodes,True,EPSG:32643,"memory?geometry=Point&crs=EPSG:32643&field=node_id:integer(0,0)&uid={e6658570-a574-42d9-a71f-e6d198a7daef}"
+Kundalahalli_Graph_Nodes_Corrected,True,EPSG:32643,"memory?geometry=Point&crs=EPSG:32643&field=node_id:integer(0,0)&uid={1067278b-2c5c-4365-be66-d12551fb2bf9}"
+Kundalahalli_Network_Pilot,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Kundalahalli_Network_Pilot.gpkg
+Kundalahalli_Ped_Graph_Edges,True,EPSG:32643,"memory?geometry=LineString&crs=EPSG:32643&field=edge_id:integer(0,0)&field=source_fid:integer(0,0)&field=from_node:integer(0,0)&field=to_node:integer(0,0)&field=length_m:double(0,0)&field=highway:string(0,0)&field=name:string(0,0)&uid={9155ec83-1b50-44d3-b7de-c7ca37ae16e0}"
+Kundalahalli_Ped_Graph_Nodes,True,EPSG:32643,"memory?geometry=Point&crs=EPSG:32643&field=node_id:integer(0,0)&field=degree:integer(0,0)&uid={bbdee211-1c1c-4eb5-98a7-a9a7228aeb6a}"
+Kundalahalli_Ped_Stop_Attachments,True,EPSG:32643,"memory?geometry=Point&crs=EPSG:32643&field=stop_fid:integer(0,0)&field=stop_name:string(0,0)&field=edge_id:integer(0,0)&field=source_fid:integer(0,0)&field=highway:string(0,0)&field=off_net_m:double(0,0)&uid={bcc429a3-f84c-45dc-993b-e025c089f7d2}"
+Kundalahalli_Pedestrian_Network,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Kundalahalli_Pedestrian_Network.gpkg|layername=Kundalahalli_Pedestrian_Network
+Kundalahalli_Potential_Graph_Connections,True,EPSG:32643,"memory?geometry=LineString&crs=EPSG:32643&field=node_a:integer(0,0)&field=node_b:integer(0,0)&field=comp_a:integer(0,0)&field=comp_b:integer(0,0)&field=distance_m:double(0,0)&uid={d5232a5d-f4cf-4d01-bd25-29411a34c449}"
+Kundalahalli_Safe_Intersection_Points,True,EPSG:32643,"memory?geometry=Point&crs=EPSG:32643&field=line_a:string(0,0)&field=line_b:string(0,0)&field=level_a:string(0,0)&field=level_b:string(0,0)&uid={0949268b-fe98-4112-b745-bb4be904714d}"
+Kundalahalli_Suspicious_Routes,True,EPSG:32643,"memory?geometry=LineString&crs=EPSG:32643&field=route:string(0,0)&field=stop_a:integer(0,0)&field=stop_b:integer(0,0)&field=network_m:double(0,0)&field=edge_count:integer(0,0)&uid={0cb9eac6-fcef-4b41-a918-2068f7a62546}"
+Main_Road_Pedestrian_Inspection,True,EPSG:32643,"memory?geometry=LineString&crs=EPSG:32643&field=fid:int8(0,0)&field=id:int8(0,0)&field=osm_id:string(0,0)&field=name:string(0,0)&field=highway:string(0,0)&field=waterway:string(0,0)&field=aerialway:string(0,0)&field=barrier:string(0,0)&field=man_made:string(0,0)&field=railway:string(0,0)&field=z_order:integer(0,0)&field=other_tags:string(0,0)&uid={d7643632-1c83-4e8a-8984-0e64b7875818}"
+North_Wards_Repaired,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/North_Wards_Repaired.gpkg|layername=North_Wards_Repaired
+North_Wards,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/North_Wards.gpkg
+Population_Central_100m,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Population_Central_100m.tif
+Population_East_100m_v2,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Population_East_100m_v2.tif
+Population_East_Central_100m,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Population_East_Central_100m.tif
+Population_South_100m,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/South/Population_South_100m.tif
+Population_West_100m,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/West/Population_West_100m.tif
+Priority Ranking - Map,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/Bengaluru_Ward_Priority_Ranking.gpkg|layername=Bengaluru_Ward_Priority
+South_Wards,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/South_Wards.gpkg
+South_Wards_Repaired,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/South_Wards_Repaired.gpkg|layername=South_Wards_Repaired
+Statistics,True,,"memory?geometry=NoGeometry&crs=EPSG:4326&field=count:integer(0,0)&field=unique:integer(0,0)&field=empty:integer(0,0)&field=filled:integer(0,0)&field=min:double(0,0)&field=max:double(0,0)&field=range:double(0,0)&field=sum:double(0,0)&field=mean:double(0,0)&field=median:double(0,0)&field=stddev:double(0,0)&field=cv:double(0,0)&field=minority:double(0,0)&field=majority:double(0,0)&field=q1:double(0,0)&field=q3:double(0,0)&field=iqr:double(0,0)&uid={f957b5e9-993d-463b-8710-4073a6264d5c}"
+Statistics by category,True,,"memory?geometry=NoGeometry&crs=EPSG:4326&field=Corporation:string(0,0)&field=count:integer(0,0)&uid={89ae4995-4931-4b9c-8452-ee9206828e66}"
+Uncovered Population - Map,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/Bengaluru_Ward_Accessibility_All_Regions.gpkg|layername=Bengaluru_Ward_Accessibility
+Ward_Bus_Accessibility,True,EPSG:32643,./cache/GIS PROJECT/03_Master_QGIS/Ward_Bus_Accessibility_Consistent.gpkg|layername=Ward_Bus_Accessibility
+Ward_Bus_Accessibility,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/South/Ward_Bus_Accessibility_Consistent.gpkg|layername=Ward_Bus_Accessibility
+Ward_Bus_Accessibility,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/North/Ward_Bus_Accessibility_Consistent.gpkg|layername=Ward_Bus_Accessibility
+Ward_Bus_Accessibility,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/West/Ward_Bus_Accessibility_Consistent.gpkg|layername=Ward_Bus_Accessibility
+Ward_MultiDistance_Accessibility,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/West/Ward_MultiDistance_Accessibility.gpkg|layername=Ward_MultiDistance_Accessibility
+Ward_MultiDistance_Accessibility,True,EPSG:32643,./cache/GIS PROJECT/03_Master_QGIS/Ward_MultiDistance_Accessibility.gpkg|layername=Ward_MultiDistance_Accessibility
+Ward_MultiDistance_Accessibility,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/North/Ward_MultiDistance_Accessibility.gpkg|layername=Ward_MultiDistance_Accessibility
+Ward_MultiDistance_Accessibility,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Regional_Results/South/Ward_MultiDistance_Accessibility.gpkg|layername=Ward_MultiDistance_Accessibility
+Wards_BusStop_Coverage_PopStats,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Wards_BusStop_Coverage_PopStats.gpkg
+Wards_BusStop_Coverage,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/Wards_BusStop_Coverage.gpkg
+West_Wards,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/West_Wards.gpkg
+West_Wards_Repaired,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/West_Wards_Repaired.gpkg|layername=West_Wards_Repaired
+OpenStreetMap,True,EPSG:3857,crs=EPSG:3857&format&tilePixelRatio=1&type=xyz&url=https://tile.openstreetmap.org/%7Bz%7D/%7Bx%7D/%7By%7D.png&zmax=19&zmin=0
+BMTC_Routes — bmtc_routes,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/BMTC_Routes.gpkg|layername=bmtc_routes
+BMTC_Stops — bmtc_stops,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/BMTC_Stops.gpkg|layername=bmtc_stops
+wards_projected — gba_wards,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/wards_projected.gpkg|layername=gba_wards
+ind_pop_2025_CN_100m_R2025A_v1,False,EPSG:4326,./cache/GIS PROJECT/01_Raw_Data/Population/ind_pop_2025_CN_100m_R2025A_v1.tif
+"planet_77.126,12.636_78.149,13.340 — lines",False,EPSG:4326,"./cache/GIS PROJECT/01_Raw_Data/planet_77.126,12.636_78.149,13.340-geopackage/planet_77.126,12.636_78.149,13.340.gpkg|layername=lines"
+"planet_77.126,12.636_78.149,13.340 — multilinestrings",False,EPSG:4326,"./cache/GIS PROJECT/01_Raw_Data/planet_77.126,12.636_78.149,13.340-geopackage/planet_77.126,12.636_78.149,13.340.gpkg|layername=multilinestrings"
+Kundalahalli_Line_Intersections,True,EPSG:32643,"memory?geometry=Point&crs=EPSG:32643&field=fid:int8(0,0)&field=id:int8(0,0)&field=osm_id:string(0,0)&field=name:string(0,0)&field=highway:string(0,0)&field=waterway:string(0,0)&field=aerialway:string(0,0)&field=barrier:string(0,0)&field=man_made:string(0,0)&field=railway:string(0,0)&field=z_order:integer(0,0)&field=other_tags:string(0,0)&field=intersect_fid:int8(0,0)&field=intersect_id:int8(0,0)&field=intersect_osm_id:string(0,0)&field=intersect_name:string(0,0)&field=intersect_highway:string(0,0)&field=intersect_waterway:string(0,0)&field=intersect_aerialway:string(0,0)&field=intersect_barrier:string(0,0)&field=intersect_man_made:string(0,0)&field=intersect_railway:string(0,0)&field=intersect_z_order:integer(0,0)&field=intersect_other_tags:string(0,0)&uid={d3f90c60-89d1-477c-ba65-5062843611d2}"
+routes,False,EPSG:4326,./cache/GIS PROJECT/01_Raw_Data/BMTC/New_Data/routes.geojson|geometrytype=MultiLineString|uniqueGeometryType=yes
+stops,False,EPSG:4326,./cache/GIS PROJECT/01_Raw_Data/BMTC/New_Data/stops.geojson
+wards,False,EPSG:4326,./cache/GIS PROJECT/01_Raw_Data/GBA_Wards/blr-gba-data-main/data/wards.geojson|geometrytype=MultiPolygon|uniqueGeometryType=yes
+wards_fixed,True,EPSG:32643,./cache/GIS PROJECT/02_Cleaned_Data/wards_fixed.gpkg

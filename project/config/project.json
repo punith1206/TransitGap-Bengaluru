@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-09",
+  "crs": 32643,
+  "bus_m": 400,
+  "metro_m": 800,
+  "edge_buffer_m": 2000,
+  "transfer_m": 400,
+  "weights": {
+    "walking": 0.5,
+    "availability": 0.3,
+    "transfer": 0.2
+  },
+  "max_stops": 3,
+  "detour_limit": null,
+  "solver": null,
+  "seed": 42,
+  "raw": "data/raw",
+  "out": "data/processed",
+  "gtfs_commit": "9932a4feec2df3d6586e16501cafb132e5d62fc8",
+  "walking_snap_m": {
+    "demand": 75,
+    "bus": 45,
+    "gate": 45
+  },
+  "shape_offset_m": 100,
+  "shape_order_tolerance_m": 35,
+  "routing_search_m": 2000,
+  "stage4": {
+    "weights": {
+      "W": 0.3333333333333333,
+      "S": 0.3333333333333333,
+      "T": 0.3333333333333333
+    },
+    "route_cap": 5,
+    "low_score": 0.4,
+    "station_context_m": 800,
+    "weak_stop_max": 2,
+    "weak_route_quantile": 0.25,
+    "long_transfer_m": 200,
+    "cluster_min_population": 1000,
+    "population_tolerance": 0.001
+  },
+  "stage5": {
+    "radius": 5000,
+    "offset": 35,
+    "spacing": 200,
+    "length": 7500,
+    "ratio": 1.8,
+    "near": 400
+  }
+}
